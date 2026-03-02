@@ -4,8 +4,12 @@ let box1=document.querySelector(".box1");
 // let box2=document.querySelector(".box2");
 // let box3=document.querySelector(".box3");
 box1.forEach(box => {
-    box1.ondragstart=function(){}
-    let id=this.id
+    box1.ondragstart=function(){
+        let id=this.id
+    }
+    box1.ondrag=function(){}
+    box1.ondargend=function(){}
+    
 });
 
 areaStyle.ondragover=function(ev){
